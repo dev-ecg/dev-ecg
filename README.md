@@ -6,10 +6,10 @@ After completing an intensive development bootcamp, I’m focused on refining my
 ---
 
 # 💫 About Me
-- 🎓 Bootcamp graduate in Full Stack Web Development (JavaScript, React, Node.js, MongoDB, Express)<br>🌱 Currently working on personal projects to solidify my skills<br>
-- 🚀 Open to collaborate on real-world projects and learn from other developers<br>
-- 🌍 Based in Granada, Spain — open to remote, hybrid, or onsite opportunities<br>
-- 💬 Languages: Spanish 🇪🇸 | English 🇬🇧
+🎓 Bootcamp graduate in Full Stack Web Development (JavaScript, React, Node.js, MongoDB, Express)<br>🌱 Currently working on personal projects to solidify my skills<br>
+🚀 Open to collaborate on real-world projects and learn from other developers<br>
+🌍 Based in Granada, Spain — open to remote, hybrid, or onsite opportunities<br>
+💬 Languages: Spanish 🇪🇸 | English 🇬🇧
 
 
 ## 📫 Contact Me
