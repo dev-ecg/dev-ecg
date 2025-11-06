@@ -16,6 +16,11 @@ After completing an intensive development bootcamp, I’m focused on refining my
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eulalia-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-ecg/)
 [![Email](https://img.shields.io/badge/Email-cgeulalia11@gmail.com-green?logo=gmail&logoColor=white)](mailto:cgeulalia11l@gmail.com)
 
+<p align="center">
+<img
+src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2g3cDR0eno1dm5na3IydTJpNzFtem5vZGNhczRia2g4Zjc2b2hpeCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L8K62iTDkzGX6/giphy.gif"> 
+</p>
+
 # 💻 Tech Stack
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
